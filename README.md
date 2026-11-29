@@ -41,7 +41,11 @@ Dashboard monitoring performa siswa Jaya Jaya Institut menampilkan:
 - **Distribusi Usia**: pola usia pendaftaran berdasarkan status.
 - **Top Course dengan Dropout Terbanyak**: program studi yang perlu perhatian khusus.
 
-Screenshot dashboard tersedia di file `zulfamalika23-dashboard.png`.
+Dashboard dapat diakses secara online melalui tautan berikut:
+
+[https://zulfamalika23.github.io/jaya-jaya-institut-dropout/dashboard.html](https://zulfamalika23.github.io/jaya-jaya-institut-dropout/dashboard.html)
+
+Screenshot dashboard juga tersedia di file `zulfamalika23-dashboard.png`.
 
 ## Menjalankan Sistem Machine Learning
 
