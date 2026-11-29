@@ -6,7 +6,7 @@ Jaya Jaya Institut merupakan institusi pendidikan perguruan yang telah berdiri s
 
 ### Permasalahan Bisnis
 
-1. Tingkat dropout siswa yang tinggi (~32% dari total siswa yang sudah memiliki status akhir) menjadi ancaman serius bagi keberlangsungan institusi.
+1. Tingginya angka *dropout* siswa menjadi ancaman serius bagi keberlangsungan dan reputasi institusi.
 2. Belum adanya sistem deteksi dini (*early warning system*) untuk mengidentifikasi siswa yang berisiko dropout sehingga intervensi dapat dilakukan lebih awal.
 3. Kurangnya pemahaman terhadap faktor-faktor utama yang memengaruhi keputusan siswa untuk dropout.
 
@@ -24,6 +24,9 @@ Sumber data: [Dataset Students' Performance — Dicoding](https://github.com/dic
 
 Setup environment:
 ```
+python -m venv venv
+source venv/bin/activate  # Untuk Linux/Mac
+# venv\Scripts\activate   # Untuk Windows
 pip install -r requirements.txt
 ```
 
